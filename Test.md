@@ -1,1 +1,4 @@
 Summary Command for Solo Users:If you just want to save everything and upload it in one go, you can chain the commands:git add . && git commit -m "your message" && git pushDo you want to learn how [...] he GitHub CLI (gh) doesn't have a single command that perfectly replaces that specific "add + commit + push" chain because gh is designed to complement Git, not replace its core file-tracking funct[...]Use code with caution.(The -a stands for "all" and handles the add step for you.)3. Create a Custom Alias (The best solution)Since you are on Lubuntu, you can create a custom command (like gpu for [...]Use code with caution.Add this line at the bottom:bashalias checkin='git add . && git commit -m "update" && git push'Use code with caution.Save and refresh: source ~/.bashrc.Now, whenever you want to "check in" your edits, you just type:checkinWhy doesn't gh do this?The GitHub CLI focuses on GitHub features (Pul[...]
+
+
+# Extra txt
